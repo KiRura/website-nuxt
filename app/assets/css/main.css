@@ -1,7 +1,38 @@
-@import "tailwindcss";
-@import "@nuxt/ui";
+@import "./color/index.css";
+@import "./fonts.css";
+@import "./size.css";
 
-@theme {
-   --font-sans: Inter, Noto Sans JP, sans-serif;
-   --font-mono: Google Sans Code, M PLUS 1 Code, monospace;
+* {
+   margin: 0;
+   box-sizing: border-box;
+}
+
+body {
+   color: var(--colors-fg);
+   font-family: var(--font-sans);
+   background-color: var(--colors-bg);
+}
+
+code {
+   font-family: var(--font-mono);
+}
+
+a {
+   color: var(--colors-orange-fg);
+}
+
+.container {
+   max-width: var(--sizes-w-8xl);
+	width: 100%;
+	margin: 0 auto;
+   padding: 0 20px;
+
+   animation-name: fade-in;
+   animation-duration: 300ms;
+}
+
+@keyframes fade-in {
+   from {opacity: 0%;}
+
+   to {opacity: 100%;}
 }

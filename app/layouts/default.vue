@@ -1,8 +1,8 @@
 <template>
 	<div>
 		<AppHeader />
-		<UMain>
+		<main>
 			<slot />
-		</UMain>
+		</main>
 	</div>
 </template>

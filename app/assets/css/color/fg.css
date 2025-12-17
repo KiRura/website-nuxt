@@ -1,0 +1,11 @@
+:root {
+   --colors-fg: #111;
+   --colors-fg-muted: #666;
+   --colors-orange-fg: #a75d0a;
+
+   @media (prefers-color-scheme: dark) {
+      --colors-fg: #FFF;
+      --colors-fg-muted: #BBB;
+      --colors-orange-fg: #ffb662;
+   }
+}

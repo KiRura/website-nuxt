@@ -1,6 +1,6 @@
 <template>
-	<UContainer>
+	<div class="container">
 		<h2>No Latest Post</h2>
 		<p>まだ何も無い</p>
-	</UContainer>
+	</div>
 </template>
